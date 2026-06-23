@@ -1,0 +1,4 @@
+# Dependências para deploy no Hugging Face Spaces (Projeto 1)
+gradio
+openai
+python-dotenv
